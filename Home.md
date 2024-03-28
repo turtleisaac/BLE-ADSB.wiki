@@ -10,3 +10,6 @@ Please see [Radio.md](https://github.com/turtleisaac/BLE-ADSB/blob/main/Radio.md
 
 ## Privacy Policy
 Our privacy policy can be found [here](https://github.com/turtleisaac/BLE-ADSB/blob/main/Privacy.md).
+
+## Help and Questions
+Please feel free to ask questions and for help in the [Issues](https://github.com/turtleisaac/BLE-ADSB/issues) tab here on GitHub!
