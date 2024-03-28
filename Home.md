@@ -1,1 +1,3 @@
-Welcome to the SeePlanes wiki!
+# Welcome to the SeePlanes wiki!
+
+SeePlane is your go-to app for discovering nearby aircraft, whether you're in the air, on land, or at sea, all without needing an internet connection! Simply download the app from the App Store and have a radio USB dongle and a personal computer with Bluetooth capability and Python installed nearby to get started. Once in the app, follow the prompts to connect to your computer via Bluetooth, and you're all set! View aircraft near you directly on the screen, and explore details such as airline name, velocity, altitude, and more. Get your hands on it now for free!
