@@ -7,3 +7,6 @@ Please see the [BLE-ADSB README](https://github.com/turtleisaac/BLE-ADSB/blob/ma
 
 ## Radio Receiver USB Dongle and Antenna
 Please see [Radio.md](https://github.com/turtleisaac/BLE-ADSB/blob/main/Radio.md) for info on the accessories you need to use BLE-ADSB and SeePlanes.
+
+## Privacy Policy
+Our privacy policy can be found [here](https://github.com/turtleisaac/BLE-ADSB/blob/main/Privacy.md).
